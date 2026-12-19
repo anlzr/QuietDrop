@@ -48,7 +48,7 @@ try {
     if($Test){
         & $cs @refs /target:winexe /define:LOOPTEST /out:LoopTest.exe @files Checks.cs
     } else {
-        $contents=$files+@('LICENSE','build.ps1','README.md','verify.py','Checks.cs')
+        $contents=$files+@('LICENSE','build.ps1','README.md','verify.py','Checks.cs','docs','Install.cs','pack.ps1','Начни здесь.txt')
         Compress-Archive -LiteralPath $contents -DestinationPath Source.zip -Force
         & $cs @refs /target:winexe /resource:Source.zip,Source.zip /out:QuietDrop.exe @files
     }
